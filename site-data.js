@@ -382,8 +382,8 @@
       title: "Services",
       eyebrow: "Memphis IT & security help · Flat prices",
       headline: "Local IT and security help for <em>small offices.</em>",
-      lede: "I help Memphis-area small offices with practical IT and security work. I am CompTIA Security+, Network+, and CySA+ certified, and I hold ISC2 Certified in Cybersecurity. Prices are flat. There are no contracts and no monthly fees.",
-      voice: "The Services page lists flat-price IT and security help for small offices in Memphis, including a Security Checkup, an Office Tune-Up, a Tax-Season Security Pack, and website and social-media setup. Website prices are marked as placeholders pending confirmation.",
+      lede: "I help Memphis-area small offices with practical IT and security work. I am CompTIA Security+, Network+, and CySA+ certified, and I hold ISC2 Certified in Cybersecurity. On-site IT offers have flat prices. There are no contracts and no monthly fees.",
+      voice: "The Services page lists flat-price IT and security help for small offices in Memphis, including a Security Checkup, an Office Tune-Up, and a Tax-Season Security Pack, plus website and social-media setup quoted on request.",
       compact: true,
       actions: [["mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Services%20Inquiry&body=Hello%20Langston%2C%0A%0AI%20am%20interested%20in%20Eora%20Labs%20services.%0A%0AOrganization%3A%0AWhat%20I%20need%20help%20with%3A%0APreferred%20timing%3A%0A%0AThank%20you.","Email Langston","primary"],["/contact/","Contact page","secondary"]],
       content: `
@@ -412,24 +412,24 @@
         </div></section>
 
         <section class="section band"><div class="inner">
-          <header class="section-heading reveal"><div><p class="eyebrow">Websites &amp; social pages</p><h2>A clear online presence for a small business.</h2></div><p>Website and social-media prices are not final yet. The figures below are placeholders and are shown as <span class="price-placeholder">$[confirm]</span> until those rates are set.</p></header>
+          <header class="section-heading reveal"><div><p class="eyebrow">Websites &amp; social pages</p><h2>A clear online presence for a small business.</h2></div><p>Website and social-media work is quoted for each project. Use Get a quote on any offer below, or open the <a href="/contact/">contact page</a>.</p></header>
           <div class="cards service-offers">
             <article class="card reveal" data-tilt>
               <p class="card-number">04</p>
               <h3>Small-business website</h3>
-              <p class="offer-price"><span class="price-placeholder">Starting at $[confirm]</span></p>
+              <p class="offer-quote"><a href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Website%20Quote">Get a quote</a></p>
               <p>A new site on WordPress, Webflow, or a static setup, built to be easy to maintain and clear on phones as well as desktops.</p>
             </article>
             <article class="card reveal" data-tilt>
               <p class="card-number">05</p>
               <h3>Facebook &amp; Instagram setup kit</h3>
-              <p class="offer-price"><span class="price-placeholder">Starting at $[confirm]</span></p>
+              <p class="offer-quote"><a href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Website%20Quote">Get a quote</a></p>
               <p>Profile setup, bio and link, highlight or cover artwork, and starter posts, prepared so you can publish when you are ready. Nothing is posted without your go-ahead.</p>
             </article>
             <article class="card reveal" data-tilt>
               <p class="card-number">06</p>
               <h3>Site refresh</h3>
-              <p class="offer-price"><span class="price-placeholder">Starting at $[confirm]</span></p>
+              <p class="offer-quote"><a href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Website%20Quote">Get a quote</a></p>
               <p>A cleanup of an existing site: clearer pages, mobile fixes, and updated contact and service information.</p>
             </article>
           </div>
