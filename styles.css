@@ -889,3 +889,13 @@ body.editorial-theme .resume-qualifications dd{margin:.15rem 0 0;color:#333}
   a{color:#000;text-decoration:none}
   @page{margin:14mm}
 }
+
+/* services offers */
+.offer-price{margin:.2rem 0 .7rem;color:var(--cyan);font-size:1.45rem;font-weight:750;letter-spacing:.02em;line-height:1.2}
+.price-placeholder{display:inline-block;padding:.15rem .5rem;border:1px dashed var(--amber);border-radius:4px;background:rgba(242,205,105,.14);color:var(--amber);font-family:ui-sans-serif,system-ui,sans-serif;font-size:.92em;font-weight:750;letter-spacing:.02em}
+body.editorial-theme .card .offer-price{margin:.15rem 0 .7rem;color:#176f84;font-family:Georgia,"Times New Roman",serif;font-size:1.85rem;font-weight:500;letter-spacing:0;line-height:1.15}
+body.editorial-theme .price-placeholder{border-color:#b78914;background:#fff4cc;color:#6a4f00;font-size:.95rem}
+body.editorial-theme .cards.service-offers{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){
+  body.editorial-theme .cards.service-offers{grid-template-columns:1fr}
+}
