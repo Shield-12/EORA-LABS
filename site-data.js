@@ -379,77 +379,92 @@
     },
 
     services: {
-      title: "Pilot Services",
-      eyebrow: "Limited pilot engagements · Memphis area",
-      headline: "Assess first. Then improve <em>what actually matters.</em>",
-      lede: "I accept a limited number of clearly scoped pilot engagements where I can assess, document, standardize, and improve small-organization IT environments without pretending to be a 24/7 managed service provider.",
-      voice: "The Pilot Services page explains limited assessment, documentation, Microsoft 365, endpoint, automation, and infrastructure planning services. Engagements begin with discovery and written scope rather than open-ended production changes.",
+      title: "Services",
+      eyebrow: "Memphis IT & security help · Flat prices",
+      headline: "Local IT and security help for <em>small offices.</em>",
+      lede: "I help Memphis-area small offices with practical IT and security work. I am CompTIA Security+, Network+, and CySA+ certified, and I hold ISC2 Certified in Cybersecurity. On-site IT offers have flat prices. There are no contracts and no monthly fees.",
+      voice: "The Services page lists flat-price IT and security help for small offices in Memphis, including a Security Checkup, an Office Tune-Up, and a Tax-Season Security Pack, plus website and social-media setup quoted on request.",
       compact: true,
-      actions: [["mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Pilot%20Services%20Inquiry&body=Hello%20Langston%2C%0A%0AI%20am%20contacting%20Eora%20Labs%20about%20a%20possible%20IT%20pilot%20engagement.%0A%0AOrganization%3A%0ANumber%20of%20employees/devices%3A%0APrimary%20concern%20or%20goal%3A%0ACurrent%20Microsoft%20365%20environment%20%28if%20known%29%3A%0APreferred%20timeline%3A%0ABest%20contact%20method%3A%0A%0AThank%20you.","Discuss a pilot","primary"],["/projects/eora-lab/","Review technical evidence","secondary"]],
+      actions: [["mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Services%20Inquiry&body=Hello%20Langston%2C%0A%0AI%20am%20interested%20in%20Eora%20Labs%20services.%0A%0AOrganization%3A%0AWhat%20I%20need%20help%20with%3A%0APreferred%20timing%3A%0A%0AThank%20you.","Email Langston","primary"],["/contact/","Contact page","secondary"]],
       content: `
-        ${detail(`
-          <p class="eyebrow">Recommended starting point</p>
-          <h2>Technology Assessment &amp; Modernization Plan</h2>
-          <p>Before I recommend a server, cloud subscription, deployment method, or security product, I first review the environment and identify what the organization actually needs. The goal is a defensible plan, not a predetermined technology sale.</p>
-          <h3>Assessment areas</h3>
-          <ul class="check-list">
-            <li>Users, devices, administrator accounts, and Microsoft 365 licensing</li>
-            <li>Identity, multifactor authentication, onboarding, offboarding, and access-control habits</li>
-            <li>Network, Wi-Fi, file sharing, printing, and remote-access dependencies</li>
-            <li>Endpoint configuration, patching, deployment, and inventory practices</li>
-            <li>Backup, recovery, documentation, and obvious continuity risks</li>
-          </ul>
-          <h3>Client deliverables</h3>
-          <ul class="check-list">
-            <li>Plain-language findings and prioritized risks</li>
-            <li>Current-state technology and responsibility summary</li>
-            <li>Recommended next actions grouped by urgency</li>
-            <li>A separately scoped implementation proposal for approved follow-on work</li>
-          </ul>
-          <div class="callout"><strong>Why begin here?</strong><p>A five-person law office, a clinic, a nonprofit, and a construction company should not receive the same architecture. Discovery prevents unnecessary servers, unsuitable cloud subscriptions, weak permissions, and expensive rework.</p></div>
-        `,`
-          <span class="status current">Accepting limited pilot inquiries</span>
-          <h3>Engagement details</h3>
-          <dl>
-            <div><dt>Initial conversation</dt><dd>No-cost project-fit discussion</dd></div>
-            <div><dt>Pricing</dt><dd>Fixed quote after discovery</dd></div>
-            <div><dt>Initial market</dt><dd>Memphis-area small organizations</dd></div>
-            <div><dt>Delivery model</dt><dd>Defined scope and written deliverables</dd></div>
-            <div><dt>Current limitation</dt><dd>No 24/7 managed support</dd></div>
-          </dl>
-        `)}
-
         <section class="section"><div class="inner">
-          <header class="section-heading"><div><p class="eyebrow">Scoped service areas</p><h2>Implementation work only after the environment is understood.</h2></div><p>These services may be delivered independently or as follow-on work after an assessment. Architecture and tooling depend on the client's requirements, licensing, risk, and existing systems.</p></header>
-          <div class="cards services-static">
-            <article class="card"><p class="card-number">01</p><h3>Microsoft 365 Identity &amp; Security</h3><p>I can help clean up accounts and licenses, review administrator roles, support MFA rollout, configure mailbox and group basics, and document onboarding/offboarding procedures.</p></article>
-            <article class="card"><p class="card-number">02</p><h3>Documentation &amp; Continuity</h3><p>I can create asset inventories, network diagrams, vendor registers, administrative records, operating procedures, and backup or recovery documentation that reduce single-person knowledge risk.</p></article>
-            <article class="card"><p class="card-number">03</p><h3>Administrative Automation</h3><p>I can build PowerShell-assisted workflows for repeatable provisioning, inventory collection, reporting, software deployment, and routine Windows administration.</p></article>
-            <article class="card"><p class="card-number">04</p><h3>Endpoint Deployment Pilot</h3><p>I can help define device standards, required applications, enrollment procedures, and a limited deployment method, including Intune and Autopilot where licensing and business need justify it.</p></article>
-            <article class="card"><p class="card-number">05</p><h3>Windows Server &amp; Hybrid Planning</h3><p>I can plan Active Directory, DNS, DHCP, file services, and hybrid-management improvements when local infrastructure is genuinely warranted and not just inherited by habit.</p></article>
-            <article class="card"><p class="card-number">06</p><h3>Remediation Project</h3><p>I can execute approved findings as a separate scoped project with validation evidence, handoff documentation, and explicit exclusions.</p></article>
+          <header class="section-heading reveal"><div><p class="eyebrow">On-site offers</p><h2>Clear work. Flat prices.</h2></div><p>Each visit ends with written notes so you know what was found and what to do next. The Security Checkup fee is credited toward the Office Tune-Up if you book that follow-on visit.</p></header>
+          <div class="cards service-offers">
+            <article class="card reveal" data-tilt>
+              <p class="card-number">01</p>
+              <h3>Security Checkup</h3>
+              <p class="offer-price">$125</p>
+              <p>A one-hour visit plus a written list of fixes. If you later book the Office Tune-Up, this $125 is credited toward that $250 price.</p>
+            </article>
+            <article class="card reveal" data-tilt>
+              <p class="card-number">02</p>
+              <h3>Office Tune-Up</h3>
+              <p class="offer-price">$250</p>
+              <p>One visit: Microsoft 365 or Google Workspace set up properly, Wi-Fi and firewall locked down, up to three PCs cleaned up and updated, and a one-page summary.</p>
+            </article>
+            <article class="card reveal" data-tilt>
+              <p class="card-number">03</p>
+              <h3>Tax-Season Security Pack</h3>
+              <p class="offer-price">$300</p>
+              <p>The Office Tune-Up, plus a written security plan using the IRS's free template, and multi-factor login turned on.</p>
+            </article>
           </div>
         </div></section>
 
         <section class="section band"><div class="inner">
-          ${detail(`
-            <p class="eyebrow">Boundaries</p><h2>Professional scope protects both sides.</h2>
-            <p>I do not present pilot services as a substitute for a full managed service provider, a compliance firm, legal counsel, or an emergency break-fix contract. I also do not make open-ended production changes without written scope, approval, rollback thinking, and a defined validation step.</p>
-            <h3>Not currently offered</h3>
-            <ul class="check-list">
-              <li>24/7 managed support or emergency response retainers</li>
-              <li>Guaranteed HIPAA, legal, insurance, or regulatory compliance outcomes</li>
-              <li>Unscoped production changes or undocumented administrative access</li>
-              <li>Work that requires hiding risk, bypassing authorization, or weakening security controls</li>
-            </ul>
-          `,`
-            <h3>Professional basis</h3><dl>
-              <div><dt>Experience</dt><dd>7+ years across government, healthcare, and field IT</dd></div>
-              <div><dt>Education</dt><dd>B.B.A. Management Information Systems</dd></div>
-              <div><dt>Certifications</dt><dd>CySA+ · Security+ · Network+ · ISC2 CC</dd></div>
-              <div><dt>Operating principle</dt><dd>Assess, document, implement, validate</dd></div>
-            </dl>
-          `)}
+          <header class="section-heading reveal"><div><p class="eyebrow">Websites &amp; social pages</p><h2>A clear online presence for a small business.</h2></div><p>Website and social-media work is quoted for each project. Use Get a quote on any offer below, or open the <a href="/contact/">contact page</a>.</p></header>
+          <div class="cards service-offers">
+            <article class="card reveal" data-tilt>
+              <p class="card-number">04</p>
+              <h3>Small-business website</h3>
+              <p class="offer-quote"><a href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Website%20Quote">Get a quote</a></p>
+              <p>A new site on WordPress, Webflow, or a static setup, built to be easy to maintain and clear on phones as well as desktops.</p>
+            </article>
+            <article class="card reveal" data-tilt>
+              <p class="card-number">05</p>
+              <h3>Facebook &amp; Instagram setup kit</h3>
+              <p class="offer-quote"><a href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Website%20Quote">Get a quote</a></p>
+              <p>Profile setup, bio and link, highlight or cover artwork, and starter posts, prepared so you can publish when you are ready. Nothing is posted without your go-ahead.</p>
+            </article>
+            <article class="card reveal" data-tilt>
+              <p class="card-number">06</p>
+              <h3>Site refresh</h3>
+              <p class="offer-quote"><a href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Website%20Quote">Get a quote</a></p>
+              <p>A cleanup of an existing site: clearer pages, mobile fixes, and updated contact and service information.</p>
+            </article>
+          </div>
+        </div></section>
+
+        ${detail(`
+          <p class="eyebrow">Who it’s for</p>
+          <h2>Built for local offices that need straightforward help.</h2>
+          <p>These offers are meant for small teams in the Memphis area that want a flat price and a written summary, not a monthly contract.</p>
+          <ul class="check-list">
+            <li>Tax preparers</li>
+            <li>Insurance agents and bookkeepers</li>
+            <li>Small law offices</li>
+            <li>Churches and nonprofits</li>
+            <li>Barbers, salons, and contractors</li>
+          </ul>
+        `,`
+          <p class="eyebrow">How it works</p>
+          <h3>Book. Visit. Summary.</h3>
+          <dl>
+            <div><dt>1. Book</dt><dd>Email me with a short note about your office and what you need. I will confirm the offer, the price, and a visit time.</dd></div>
+            <div><dt>2. Visit</dt><dd>I come on site, do the agreed work, and explain what I am changing as I go.</dd></div>
+            <div><dt>3. Summary</dt><dd>You get a written list of what was done, what I found, and any recommended next steps.</dd></div>
+          </dl>
+        `)}
+
+        <section class="section"><div class="inner">
+          <div class="callout reveal">
+            <strong>Ready to talk through an offer?</strong>
+            <p>Send a short email with your organization, what you need help with, and a preferred time. I do not offer 24/7 managed support, monthly retainers, or medical-system or EHR work.</p>
+            <div class="card-actions">
+              <a class="button primary small" href="mailto:langston.brown03@gmail.com?subject=Eora%20Labs%20Services%20Inquiry">Email Langston</a>
+              <a class="button secondary small" href="/contact/">Open the contact page</a>
+            </div>
+          </div>
         </div></section>
       `
     },
