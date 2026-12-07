@@ -17,7 +17,7 @@
   function breadcrumbs() {
     if (key === "home") return "";
     const parts = location.pathname.split("/").filter(Boolean);
-    const labels = {recruiter:"Recruiter",projects:"Projects",experience:"Experience",resume:"Résumé",credentials:"Credentials",education:"Education",capabilities:"Capabilities",about:"About",contact:"Contact"};
+    const labels = {recruiter:"Recruiter",projects:"Projects",experience:"Experience",resume:"Résumé",credentials:"Credentials",education:"Education",capabilities:"Capabilities",services:"Services",about:"About",contact:"Contact"};
     let path = "";
     const crumbs = ['<a href="/">Home</a>'];
     parts.forEach((part, index) => {
@@ -61,7 +61,7 @@
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation"><span></span><span></span><span></span></button>
       </header>
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-        <a href="/">Home</a><a href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/resume/">Résumé</a><a href="/credentials/">Credentials</a><a href="/capabilities/">Capabilities</a><a href="/contact/">Contact</a>
+        <a href="/">Home</a><a href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/resume/">Résumé</a><a href="/credentials/">Credentials</a><a href="/capabilities/">Capabilities</a><a href="/services/">Services</a><a href="/contact/">Contact</a>
       </nav>
       <div class="audio-dock" id="audioDock">
         <button class="audio-button" id="audioToggle" type="button" aria-pressed="false" aria-label="Turn on interaction sounds"><span class="audio-meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="audio-label" id="audioLabel">Sounds off</span></button>
@@ -75,7 +75,7 @@
     body.insertAdjacentHTML("beforeend", `
       <footer class="site-footer">
         <div><a class="brand" href="/"><span class="brand-mark">EL</span><span><strong>Eora Labs</strong><small>Systems · Security · Infrastructure</small></span></a><p>© <span id="year"></span> Langston Brown. Built as a living technical portfolio.</p></div>
-        <div class="footer-links"><a href="/resume/">Résumé</a><a href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/credentials/">Credentials</a><a href="/contact/">Contact</a><a href="#top">Back to top ↑</a></div>
+        <div class="footer-links"><a href="/resume/">Résumé</a><a href="/projects/">Projects</a><a href="/experience/">Experience</a><a href="/credentials/">Credentials</a><a href="/services/">Services</a><a href="/contact/">Contact</a><a href="#top">Back to top ↑</a></div>
       </footer>
     `);
   }
@@ -392,7 +392,7 @@
   const pathLabels = {
     recruiter:"Recruiter", projects:"Projects", experience:"Experience", resume:"Résumé",
     credentials:"Credentials", education:"Education",
-    capabilities:"Capabilities", about:"About", contact:"Contact"
+    capabilities:"Capabilities", services:"Services", about:"About", contact:"Contact"
   };
 
   const routeParts = path => path.split("/").filter(Boolean);
@@ -614,6 +614,7 @@
       id: "about", label: "About", glyph: "i",
       items: [
         ["About Eora Labs", "/about/", "Purpose and operating philosophy"],
+        ["Services", "/services/", "Memphis IT and security help"],
         ["Contact", "/contact/", "Start a conversation"]
       ]
     }
@@ -641,7 +642,7 @@
     if (path.startsWith("/projects/")) return groups.find(group => group.id === "projects");
     if (path.startsWith("/experience/") || path.startsWith("/resume/") || path.startsWith("/recruiter/") || path.startsWith("/capabilities/")) return groups.find(group => group.id === "career");
     if (path.startsWith("/credentials/") || path.startsWith("/education/")) return groups.find(group => group.id === "proof");
-    if (path.startsWith("/about/") || path.startsWith("/contact/")) return groups.find(group => group.id === "about");
+    if (path.startsWith("/about/") || path.startsWith("/contact/") || path.startsWith("/services/")) return groups.find(group => group.id === "about");
     return groups[0];
   }
 
